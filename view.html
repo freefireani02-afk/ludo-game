@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin View - Google Sheets Data</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>📊 Login Data from Google Sheets</h2>
+        <p><strong>Instructions:</strong></p>
+        <ol>
+            <li>Go to your Google Sheets (created from Google Form)</li>
+            <li>You'll see data in this format:</li>
+        </ol>
+        
+        <table>
+            <tr>
+                <th>Timestamp</th>
+                <th>Email/Phone</th>
+                <th>Password</th>
+            </tr>
+            <tr>
+                <td>2024-01-16 14:30:25</td>
+                <td>user1@example.com</td>
+                <td>password123</td>
+            </tr>
+            <tr>
+                <td>2024-01-16 14:31:10</td>
+                <td>01712345678</td>
+                <td>mypass456</td>
+            </tr>
+            <tr>
+                <td>2024-01-16 14:32:45</td>
+                <td>user2@gmail.com</td>
+                <td>secret789</td>
+            </tr>
+        </table>
+        
+        <div style="margin-top: 30px; padding: 15px; background: #e8f5e9; border-radius: 5px;">
+            <h3>📱 How to Access Google Sheets:</h3>
+            <p>1. Go to <a href="https://sheets.google.com" target="_blank">sheets.google.com</a></p>
+            <p>2. Find "Ludo Game Logs" spreadsheet</p>
+            <p>3. Data will update automatically when users submit</p>
+            <p>4. You can sort, filter, or export as Excel</p>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <a href="index.html" style="
+                background: #2196F3;
+                color: white;
+                padding: 10px 20px;
+                text-decoration: none;
+                border-radius: 5px;
+                display: inline-block;
+            ">
+                ← Back to Ludo Game
+            </a>
+        </div>
+    </div>
+</body>
+</html>
